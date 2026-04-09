@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter devices:*)",
+      "Bash(xcrun simctl:*)",
+      "Bash(xcodebuild -workspace Runner.xcworkspace -scheme Runner -sdk iphonesimulator -destination \"id=E23D78C3-5C74-449E-9D3A-40B6B71BB7F3\" CODE_SIGNING_ALLOWED=NO)",
+      "Bash(pod install:*)",
+      "Bash(xattr -cr \"/Users/antoineh/Documents/development/Flutter Apps/waze_up/build/ios/Debug-iphonesimulator/Flutter.framework\")",
+      "Bash(xattr -cr \"/Users/antoineh/Documents/development/Flutter Apps/waze_up/build\")",
+      "Bash(flutter sdk-path:*)",
+      "Bash(xargs readlink:*)",
+      "Bash(xattr -l \"/Users/antoineh/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator/Flutter.framework/Flutter\")",
+      "Bash(xattr -cr /Users/antoineh/flutter/bin/cache/artifacts/engine/)",
+      "Bash(xattr -l \"/Users/antoineh/Documents/development/Flutter Apps/waze_up/build/ios/Debug-iphonesimulator/Flutter.framework/Flutter\")",
+      "Bash(flutter --version)",
+      "Bash(xattr -d com.apple.provenance \"/Users/antoineh/Documents/development/Flutter Apps/waze_up/build/ios/Debug-iphonesimulator/Flutter.framework/Flutter\")",
+      "Bash(codesign --force --sign - --timestamp=none \"/Users/antoineh/Documents/development/Flutter Apps/waze_up/build/ios/Debug-iphonesimulator/Flutter.framework/Flutter\")",
+      "Bash(xattr -lr \"/Users/antoineh/Documents/development/Flutter Apps/waze_up/build/ios/Debug-iphonesimulator/Flutter.framework/\")",
+      "Bash(xattr -l /Users/antoineh/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator/Flutter.framework/Flutter)"
+    ]
+  }
+}
